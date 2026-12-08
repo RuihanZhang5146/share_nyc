@@ -4,6 +4,8 @@
 
 SHARE is an independent community guide for students and researchers living in New York City. The demonstration covers emergency contacts, transportation, common situations, a Columbia resource directory, and a New to NYC checklist.
 
+For an AI-assisted walkthrough or handoff, start with [AI_README.md](AI_README.md).
+
 ## Local preview
 
 Install Ruby 3.3+, Bundler, and the build tools needed by Ruby gems. Run these commands from the repository root.
@@ -40,7 +42,7 @@ New campus directories can reuse the data structure in `_data/universities.yml`.
 
 ## GitHub Pages after approval
 
-The existing repository address is configured in `_config.yml`. The repo is private. Confirm the owner’s approval, plan eligibility, and the site visibility shown in GitHub Pages settings before publishing. A private repository can have a public Pages site.
+The repository address is configured in `_config.yml`. GitHub Pages serves the published site from the repository’s configured project path.
 
 1. From the repository’s **Settings → Pages**, select **GitHub Actions** as the source.
 2. Under **Actions**, manually run **Publish SHARE to GitHub Pages** on the approved branch. The workflow builds at the base path reported by GitHub Pages and checks internal links before deployment.

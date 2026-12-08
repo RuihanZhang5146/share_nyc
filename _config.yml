@@ -32,6 +32,7 @@ exclude:
   - Gemfile.lock
   - drafts
   - README.md
+  - AI_README.md
   - CONTRIBUTING.md
   - CODE_OF_CONDUCT.md
   - CONTENT_GUIDELINES.md
