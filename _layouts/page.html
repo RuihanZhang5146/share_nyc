@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<section class="page-heading">
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="{{ '/' | relative_url }}">Home</a>{% if page.parent_title %}{% include icon.html name="chevron" %}<a href="{{ page.parent_url | relative_url }}">{{ page.parent_title }}</a>{% endif %}{% include icon.html name="chevron" %}<span aria-current="page">{{ page.title | escape }}</span></nav>
+    {% if page.eyebrow %}<span class="eyebrow">{{ page.eyebrow }}</span>{% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.summary %}<p>{{ page.summary | escape }}</p>{% endif %}
+  </div>
+</section>
+<div class="wrap page-body{% unless page.wide %} prose{% endunless %}">{{ content }}</div>

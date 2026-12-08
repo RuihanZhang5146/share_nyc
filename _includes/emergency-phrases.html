@@ -1,0 +1,5 @@
+<ul class="emergency-phrases">
+  {% for phrase in include.phrases %}
+  <li><span translate="no" lang="en">{{ phrase }}</span><span class="phrase-translation" data-translate-copy="{{ phrase | escape }}"></span></li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,19 @@
+name: Report outdated information
+description: Flag a changed contact, service, schedule, or source.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for website feedback. Keep names, addresses, private details, and incident reports out of the issue.
+  - type: textarea
+    id: request
+    attributes:
+      label: Details
+      description: Provide the page address, the outdated detail, and new information.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or context
+      description: Add official links or relevant nonsensitive browser and device information.

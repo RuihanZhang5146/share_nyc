@@ -1,0 +1,9 @@
+<details class="language-picker" data-language-picker>
+  <summary class="icon-button" aria-label="Language" title="Language">{% include icon.html name="globe" %}</summary>
+  <ul class="language-options">
+    {% for entry in site.data.locales %}
+      {% assign code = entry[0] %}{% assign locale = entry[1] %}
+      <li><a href="{{ '/' | relative_url }}" data-language="{{ code }}" lang="{{ code }}" translate="no">{{ locale.name }}</a></li>
+    {% endfor %}
+  </ul>
+</details>

@@ -1,0 +1,16 @@
+---
+layout: null
+permalink: /search-index.json
+---
+[
+{%- assign entries = site.pages | where: "searchable", true | concat: site.articles -%}
+{%- for entry in entries %}
+  {"title":{{ entry.title | jsonify }},"summary":{{ entry.summary | jsonify }},"url":{{ entry.url | relative_url | jsonify }},"tags":{{ entry.tags | join: ' ' | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+{%- for entry in site.data.search_guides -%}
+  ,{"title":{{ entry.title | jsonify }},"summary":{{ entry.summary | jsonify }},"url":{{ entry.url | relative_url | jsonify }},"tags":{{ entry.tags | jsonify }},"priority":{{ entry.priority | jsonify }}}
+{%- endfor -%}
+{%- for scenario in site.data.scenarios -%}
+  ,{"title":{{ scenario.title | jsonify }},"summary":{{ scenario.action | jsonify }},"url":{{ '/scenarios/' | append: '#' | append: scenario.id | relative_url | jsonify }},"tags":{{ scenario.tags | jsonify }}}
+{%- endfor %}
+]

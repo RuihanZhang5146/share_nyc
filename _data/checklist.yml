@@ -1,0 +1,90 @@
+- id: emergency-numbers
+  group: help
+  label: Know which NYC emergency numbers to use and save your campus Public Safety contact.
+  link: /emergency/
+  link_title: Emergency contacts
+- id: interpreter
+  group: help
+  label: Practice requesting a 911 interpreter in English.
+  link: /emergency/#interpreter
+  link_title: Calling 911 with an interpreter
+- id: text911
+  group: help
+  label: Check where Text-to-911 works and which languages it supports.
+  link: /emergency/#text-911
+  link_title: NYC Text-to-911
+- id: reporting
+  group: help
+  label: Find out how to report a crime and get support after an incident.
+  link: /resources/reporting/
+  link_title: Reporting and victim support
+- id: facilities
+  group: help
+  label: Identify an emergency department and an urgent care clinic near home or campus.
+  link: /guide/health/#where-to-go
+  link_title: Medical care resources
+- id: alerts
+  group: help
+  label: Sign up for Notify NYC and check your university’s emergency alert settings.
+  link: /resources/#weather
+  link_title: Official emergency alerts
+- id: transit
+  group: travel
+  label: Practice using the subway or bus and learn how to check service changes.
+  link: /guide/transportation/
+  link_title: Public transportation guide
+- id: help-point
+  group: travel
+  label: Identify a subway Help Point and learn how to contact MTA staff.
+  link: /guide/transportation/getting-help/
+  link_title: Get help in stations and on trains
+- id: zebra-board
+  group: travel
+  label: Find out how to recognize a Zebra Board from a safe distance.
+  link: /guide/transportation/platform-safety/
+  link_title: Subway platform guidance
+- id: commute
+  group: travel
+  label: Plan a regular commute and a backup route for late nights.
+  link: /guide/transportation/late-night/
+  link_title: Late-night travel
+- id: campus
+  group: travel
+  label: Review campus escorts, transportation, health, and support services.
+  link: /universities/
+  link_title: University directory
+- id: campus-apps
+  group: travel
+  label: Install relevant university safety and transportation apps and check escort boundaries.
+  link: /universities/
+  link_title: University directory
+- id: apartment
+  group: housing
+  label: Locate your building exits, locks, and smoke and carbon monoxide alarms.
+  link: /guide/housing/#move-in
+  link_title: Move-in safety
+- id: fire-plan
+  group: housing
+  label: Learn your building’s fire safety plan and locate exits and emergency equipment.
+  link: /emergency/#fire
+  link_title: Fire and evacuation guidance
+- id: scams
+  group: housing
+  label: Learn how to spot a rental scam before paying a deposit.
+  link: /guide/housing/#rental-scams
+  link_title: Rental scam guidance
+- id: tenant-rights
+  group: housing
+  label: Find official information on tenant rights and where to get housing help.
+  link: /guide/housing/#tenant-help
+  link_title: Tenant rights and help
+- id: contacts
+  group: housing
+  label: Choose a trusted emergency contact and save their number.
+  link: /emergency/#prepare
+  link_title: Prepare before an emergency
+- id: insurance
+  group: housing
+  label: Check your insurance coverage, network, and out-of-pocket costs.
+  link: /guide/health/#insurance
+  link_title: Health insurance resources

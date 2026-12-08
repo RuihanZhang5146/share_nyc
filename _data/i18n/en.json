@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "language": "Language",
+    "open_navigation": "Open navigation",
+    "close_navigation": "Close navigation",
+    "dark_theme": "Switch to dark theme",
+    "light_theme": "Switch to light theme",
+    "searching": "Searching…",
+    "no_results": "No results. Try another search term.",
+    "results": "{count} results",
+    "showing_results": "Showing {limit} of {count} results",
+    "search_unavailable": "Search is unavailable. Try again or browse the Safety Guide.",
+    "checklist_count": "{count} of {total} completed",
+    "saved": "Progress is saved in this browser.",
+    "restore_failed": "Progress could not be restored. You can still use this checklist.",
+    "save_failed": "Your browser could not save progress after this page closes.",
+    "translation_pending": "Translation pending",
+    "machine_translated": "Machine translated",
+    "human_review_pending": "Human review pending",
+    "human_reviewed": "Human reviewed",
+    "translation_needs_update": "Translation needs update",
+    "translation_notice": "This translation has not yet been reviewed by a human translator. The English source and official agency guidance remain the primary references.",
+    "fallback_notice": "The English version is displayed here while this translation is being prepared or reassessed.",
+    "english_source": "Read the English source",
+    "preferred_language": "Open in your saved language"
+  }
+}

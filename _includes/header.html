@@ -1,0 +1,24 @@
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="SHARE NYC home">
+      <span class="brand-mark">{% include icon.html name="brand" %}</span>
+      <span>SHARE<span class="brand-location"> NYC</span></span>
+    </a>
+    {% assign code_url = site.repository_url | default: '/contribute/#github' %}
+    {% if site.repository_url == blank %}{% assign code_url = code_url | relative_url %}{% endif %}
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      {% assign section = page.nav_section | default: page.url %}
+      {% for item in site.data.navigation %}
+        <a href="{{ item.url | relative_url }}"{% if section == item.url %} class="is-current"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+      <a class="nav-github" href="{{ code_url }}">GitHub</a>
+    </nav>
+    <div class="header-tools">
+      <a class="icon-button" href="{{ '/search/' | relative_url }}" data-search-open aria-label="Search SHARE" title="Search SHARE">{% include icon.html name="search" %}</a>
+      <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Change color theme" hidden>{% include icon.html name="moon" class="moon" %}{% include icon.html name="sun" class="sun" %}</button>
+      {% include language.html %}
+      <a class="icon-button github-button" href="{{ code_url }}" aria-label="GitHub project information" title="GitHub">{% include icon.html name="github" %}</a>
+      <button class="icon-button mobile-toggle" type="button" data-menu aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation" hidden>{% include icon.html name="menu" class="menu-icon" %}{% include icon.html name="close" class="close-icon" %}</button>
+    </div>
+  </div>
+</header>

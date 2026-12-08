@@ -1,0 +1,20 @@
+<div class="contact-grid">
+  {% for contact in site.data.emergency.contacts %}
+    <div class="contact-card{% if contact.urgent %} contact-urgent{% endif %}">
+      <a class="contact-dial" href="{{ contact.href }}">
+        <span class="contact-icon">{% include icon.html name=contact.icon %}</span>
+        <span class="contact-number">{{ contact.number }}</span>
+        <span class="sr-only">{{ contact.action | replace: ' or text', '' }}</span>
+        {% include icon.html name="external" class="contact-arrow" %}
+      </a>
+      <span class="contact-title">{{ contact.title }}</span>
+      <span class="contact-summary">{{ contact.summary }}</span>
+      {% if contact.sms %}<a class="contact-text" href="{{ contact.sms }}">Text 988</a>{% endif %}
+    </div>
+  {% endfor %}
+  <a class="contact-card contact-directory" href="{{ '/universities/' | relative_url }}">
+    <span class="contact-top"><span class="contact-icon">{% include icon.html name="university" %}</span><span class="contact-number contact-campus">Campus</span>{% include icon.html name="external" class="contact-arrow" %}</span>
+    <span class="contact-title">Campus Public Safety</span>
+    <span class="contact-summary">Find university-specific assistance.</span>
+  </a>
+</div>

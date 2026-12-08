@@ -1,0 +1,88 @@
+- id: columbia
+  name: Columbia University
+  location: New York City and Palisades, NY
+  url: /universities/columbia/
+  checked: 2026-12-07
+  contacts_source: https://publicsafety.columbia.edu/content/emergency-contacts
+  escort_source: https://publicsafety.columbia.edu/safetyescorts
+  campuses:
+    - name: Morningside
+      emergency: "212-854-5555"
+      main: "212-854-2797"
+      escort: Walking escorts are available on request at any time within the published Morningside area.
+      boundaries: West 108th to West 110th Streets between Amsterdam Avenue and Riverside Drive, and West 110th to West 122nd Streets between Morningside Drive and Riverside Drive.
+      booking: "212-854-2797"
+    - name: Manhattanville
+      emergency: "212-853-3333"
+      main: "212-853-3301"
+      escort: "Walking escorts for Manhattanville faculty, staff, and students run from 6 p.m. to 4 a.m., from campus buildings to the 125th Street and Broadway 1 train station."
+      booking: "212-853-3301"
+    - name: Columbia University Irving Medical Center
+      emergency: "212-305-7979"
+      main: "212-305-8100"
+      escort: Foot escorts are available at all times. A valid Columbia ID is required. A vehicle may be available from 6 p.m. to 6 a.m.
+      boundaries: West 159th to West 168th Streets between Riverside Drive and Amsterdam Avenue, and West 168th to West 181st Streets between Broadway and Haven Avenue.
+      booking: "212-305-8100"
+    - id: lamont
+      name: Lamont-Doherty Earth Observatory
+      emergency: "845-365-8555"
+      main: "845-359-2900"
+      escort: Check the scheduled Lamont shuttle and ask Lamont Security about after-hours options. Dedicated late-night escort or on-demand coverage requires verification.
+  shuttle:
+    url: https://transportation.columbia.edu/eveningshuttle
+    schedule_url: https://transportation.columbia.edu/content/evening-shuttle-service-monthly-start-times
+    faq_url: https://transportation.columbia.edu/content/demand-evening-shuttle-frequently-asked-questions-faqs
+    phone: "646-692-0576"
+    end: 3 a.m.
+    schedule_note: These are the start times in Columbia Transportation’s official monthly schedule. Check current announcements and the booking app before relying on a ride.
+    eligibility: Students, faculty, and staff at Morningside and Manhattanville need an active UNI and a Columbia ID. Present the ID to the driver before boarding.
+    coverage: Both pickup and drop-off must be in the published service zone. Free rides do not cover travel between campuses.
+    operation: The service runs daily, including university holidays. Before 8 p.m. it is corner-to-corner where operating. From 8 p.m. it is door-to-door.
+    hours:
+      - { months: January–February, start: 4 p.m. }
+      - { months: March, start: 6 p.m. }
+      - { months: April, start: 7 p.m. }
+      - { months: May–August, start: 8 p.m. }
+      - { months: September, start: 7 p.m. }
+      - { months: October, start: 6 p.m. }
+      - { months: November–December, start: 4 p.m. }
+  lamont:
+    security_url: https://lamont.columbia.edu/campus-services/safety
+    shuttles_url: https://transportation.columbia.edu/content/columbia-shuttles
+    extension: "8555"
+    transportation: "212-854-3382"
+  services:
+    - title: Lion Safe app
+      url: https://publicsafety.columbia.edu/app
+      summary: "Free Columbia Public Safety app for iOS and Android. It brings together emergency assistance, crime alerts, campus safety notifications, campus maps, shuttle schedules, contacts, and emergency protocols. Downloading it requires no Columbia login."
+    - title: Safe Havens
+      url: https://publicsafety.columbia.edu/safehavens
+      summary: "Participating businesses near Morningside, Manhattanville, and the medical center display a Red Lion sign and can call Public Safety or police. Use the current lists and check business hours."
+    - title: Blue Light Emergency Call Boxes
+      url: https://publicsafety.columbia.edu/emergencycallboxes
+      summary: Look for a blue light above the call box. Press the red button for help and follow the posted talk and listen instructions. Columbia lists locations for Morningside, Manhattanville, and the medical center.
+    - title: Public Safety guard booths
+      url: https://publicsafety.columbia.edu/content/guard-booth-locations
+      summary: Go to a staffed booth for help, information, or to alert Public Safety to a hazard. Check Columbia’s location list for Morningside, Manhattanville, and the medical center.
+    - title: Campus emergency alerts
+      url: https://preparedness.columbia.edu/content/stay-informed
+      summary: Confirm registration for Columbia’s emergency texts and find alerts and announcements.
+    - title: Columbia Health
+      url: https://www.health.columbia.edu/
+      summary: Find student health services and confirm hours, eligibility, and campus coverage.
+    - title: CUIMC Student Health on Haven
+      url: https://www.studenthealth.cuimc.columbia.edu/
+      summary: Find student health and wellbeing services at the medical center.
+    - title: International Students and Scholars Office
+      url: https://isso.columbia.edu/
+      summary: Find campus-specific contacts and information on arrival, visas, and maintaining student or scholar status.
+  university_reporting:
+    title: Office of Institutional Equity
+    url: https://institutionalequity.columbia.edu/content/report-incident-or-concern
+    phone: "212-854-5511"
+    summary: OIE is the university’s administrative reporting office for discrimination, discriminatory harassment, sexual misconduct, and other covered conduct. It does not provide confidential counseling. Columbia’s reporting page currently shows the online form as unavailable. Use the official email instructions, phone number, or mail and in-person options on that page.
+  confidential_support:
+    title: Columbia Sexual Violence Response
+    url: https://www.health.columbia.edu/content/survivor-advocacy
+    phone: "212-854-4357"
+    summary: 24-hour confidential advocacy and support for experiences including sexual and intimate partner violence and stalking. Check current access and campus coverage with Columbia Health.

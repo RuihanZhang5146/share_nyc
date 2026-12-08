@@ -1,0 +1,29 @@
+name: Review a guide or test the site
+description: Record a safety, translation, or usability check.
+body:
+  - type: markdown
+    attributes:
+      value: Review the site using fictional or nonsensitive examples. Keep names, personal details, and incident reports out of this issue. Test phone and text links without placing calls or sending messages.
+  - type: input
+    id: page
+    attributes:
+      label: Page address and language
+    validations:
+      required: true
+  - type: dropdown
+    id: review
+    attributes:
+      label: Review type
+      options:
+        - English safety or source review
+        - Translation review
+        - Mobile or accessibility test
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What you checked and what happened
+      description: For content, identify the wording and any official sources. For usability, include steps, device, browser, and any assistive technology. Note concerns that still need review.
+    validations:
+      required: true

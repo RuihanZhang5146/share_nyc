@@ -1,0 +1,65 @@
+checked: 2026-12-07
+contacts:
+  - number: "911"
+    title: Police, fire, or medical emergencies
+    summary: Call for immediate help.
+    action: Call 911
+    href: "tel:911"
+    icon: phone
+    urgent: true
+    source: https://www.911.gov/calling-911/
+    source_title: National 911 Program
+    details: Call when someone needs immediate police, fire, or medical assistance, including a crime in progress.
+  - number: "311"
+    title: NYC non-emergency services
+    action: Call 311
+    summary: City information and service requests.
+    href: "tel:311"
+    icon: city
+    source: https://portal.311.nyc.gov/about-nyc-311/
+    source_title: About NYC311
+    details: Use NYC311 for non-emergency City information and service requests in the five boroughs, such as a lack of hot water. The call center is open 24/7. For a local issue outside NYC, contact the relevant local authority.
+    outside_nyc: "212-639-9675"
+  - number: "988"
+    title: Mental health and crisis support
+    action: Call or text 988
+    summary: Talk with a crisis counselor.
+    href: "tel:988?oai_link_source=model_response_hotline"
+    sms: "sms:988?oai_link_source=model_response_hotline"
+    chat: "https://988lifeline.org/chat/?oai_link_source=model_response_hotline"
+    icon: heart
+    source: https://www.nyc.gov/site/doh/health/health-topics/988.page
+    source_title: NYC Health 988 guidance
+    details: Call or text for support with mental health, suicidal thoughts, emotional distress, or a substance use crisis. NYC Health describes language options by phone, text, and chat.
+text911:
+  href: "sms:911"
+  source: https://www.nyc.gov/site/text911/index.page
+  checked: 2026-12-07
+interpretation:
+  source: https://www.nyc.gov/site/nypd/services/victim-services/how-to-report-a-crime.page
+  checked: 2026-12-07
+  phrases:
+    - I need an interpreter.
+    - I need a Mandarin interpreter.
+    - I need a Japanese interpreter.
+    - I need a Korean interpreter.
+    - I need a German interpreter.
+    - I need a French interpreter.
+    - I need a Spanish interpreter.
+    - I need a Portuguese interpreter.
+phrases:
+  - I need an ambulance.
+  - I need the police.
+  - Someone is following me.
+  - Someone has fallen onto the subway tracks.
+  - "My location is…"
+poison:
+  number: "212-764-7667"
+  href: "tel:212-764-7667"
+  source: https://www.nyc.gov/site/doh/health/health-topics/poison-control.page
+  checked: 2026-12-07
+residential:
+  fire: https://www.nyc.gov/site/em/ready/fire.page
+  housing: https://www.nyc.gov/site/hpd/services-and-information/fire-safety.page
+  gas: https://portal.311.nyc.gov/article/?kanumber=KA-03185
+  fire_department: https://www.fdnysmart.org/

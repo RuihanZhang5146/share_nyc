@@ -1,0 +1,217 @@
+{
+  "interface": {
+    "checklist_count": "{count} von {total} Punkten erledigt",
+    "close_navigation": "Menü schließen",
+    "dark_theme": "Dunkelmodus aktivieren",
+    "english_source": "Englische Originalfassung lesen",
+    "fallback_notice": "Die Übersetzung wird erstellt oder geprüft. Hier steht vorerst die englische Fassung.",
+    "human_review_pending": "Redaktionelle Prüfung ausstehend",
+    "human_reviewed": "Redaktionell geprüft",
+    "language": "Sprache",
+    "light_theme": "Hellmodus aktivieren",
+    "machine_translated": "Maschinell übersetzt",
+    "no_results": "Keine Treffer. Versuchen Sie es mit einem anderen Suchbegriff.",
+    "open_navigation": "Menü öffnen",
+    "preferred_language": "In der zuletzt gewählten Sprache anzeigen",
+    "restore_failed": "Der bisherige Stand konnte nicht geladen werden. Die Checkliste ist weiterhin nutzbar.",
+    "results": "{count} Treffer",
+    "save_failed": "Der Browser kann den Fortschritt nicht speichern. Beim Schließen der Seite können die Häkchen verloren gehen.",
+    "saved": "Der Fortschritt wurde in diesem Browser gespeichert.",
+    "search_unavailable": "Die Suche ist gerade nicht verfügbar. Versuchen Sie es erneut oder lesen Sie im Sicherheitsratgeber nach.",
+    "searching": "Suche läuft …",
+    "showing_results": "Die ersten {limit} von {count} Treffern",
+    "translation_needs_update": "Übersetzung muss aktualisiert werden",
+    "translation_notice": "Diese Übersetzung wurde noch nicht redaktionell geprüft. Maßgeblich sind die englische Originalfassung und die Hinweise der zuständigen Stellen.",
+    "translation_pending": "Übersetzung ausstehend"
+  },
+  "pages": {
+    "/": {
+      "locale": "de",
+      "page_id": "/",
+      "source_locale": "en",
+      "source_revision": "26521d5e995d693b1c281f2f0d7d8c93e2bf4418d94f3e4b50bc4f25ef00d568",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/404.html": {
+      "locale": "de",
+      "page_id": "/404.html",
+      "source_locale": "en",
+      "source_revision": "e8cefa430a42978774ecf305e4a8ae4b5a25eb6fa2ebd53ba9db752fbeb82f6b",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/about/": {
+      "locale": "de",
+      "page_id": "/about/",
+      "source_locale": "en",
+      "source_revision": "710969321b866b7ee51031f3eee5fd5aa19bac4435a51791a751a42c72e1f1ec",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/community/": {
+      "locale": "de",
+      "page_id": "/community/",
+      "source_locale": "en",
+      "source_revision": "842bd9ea84bc3eac7cd0318a50392537eb7e39f9e83087ae7f504ac3e6840ee5",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/contribute/": {
+      "locale": "de",
+      "page_id": "/contribute/",
+      "source_locale": "en",
+      "source_revision": "ce5baa39c78510ade3154cda0d27089e4713363ee58e4cd2a6e29a4ed0b3c93a",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/emergency/": {
+      "locale": "de",
+      "page_id": "/emergency/",
+      "source_locale": "en",
+      "source_revision": "fbed0e31bc32c10dabac8794c2688913cb21ae7ede97c7946c2b54fcb36b190a",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/emergency/contact-sheet/": {
+      "locale": "de",
+      "page_id": "/emergency/contact-sheet/",
+      "source_locale": "en",
+      "source_revision": "26786201bd895c3c07b82b7fdb45bc4e32655cc8fe0d446798ea9d42a21a52e1",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/guide/": {
+      "locale": "de",
+      "page_id": "/guide/",
+      "source_locale": "en",
+      "source_revision": "7bee571cb334213ca052bf8196f3590f008e4cabbf592060f927e03d83b246fd",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/guide/health/": {
+      "locale": "de",
+      "page_id": "/guide/health/",
+      "source_locale": "en",
+      "source_revision": "7775d670d6b1ebaca0d989958bda12254cf50410dc419d10598ccd8d6ce8e6da",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/guide/housing/": {
+      "locale": "de",
+      "page_id": "/guide/housing/",
+      "source_locale": "en",
+      "source_revision": "6fa032ceaf621255fad901ab887642400a0620a2475f9bfb548e363ec39b4204",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/guide/personal-safety/": {
+      "locale": "de",
+      "page_id": "/guide/personal-safety/",
+      "source_locale": "en",
+      "source_revision": "369cb5a0f8a2bac8f81536feb78fb8d23ed866d56af05960a815fd48e7f39a5f",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/guide/transportation/": {
+      "locale": "de",
+      "page_id": "/guide/transportation/",
+      "source_locale": "en",
+      "source_revision": "7892869b58779efb5ab1fc8ebb8bd83bef739ed1bc81ac0b8ee7b35b322b62f6",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/new-to-nyc/": {
+      "locale": "de",
+      "page_id": "/new-to-nyc/",
+      "source_locale": "en",
+      "source_revision": "390ca735be2cc8a7013b90a8e9fcf09ec2d8588ac5d66d5797c9501cb7e10198",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/resources/": {
+      "locale": "de",
+      "page_id": "/resources/",
+      "source_locale": "en",
+      "source_revision": "42c54bbb37394234b36ff942534af33c31f65a2c18b875449f6a141e12633e42",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/resources/reporting/": {
+      "locale": "de",
+      "page_id": "/resources/reporting/",
+      "source_locale": "en",
+      "source_revision": "26bb512f22e1c5ce31b7cb7902f4a6f6bb5d92479de57eefb841a575495d8162",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/roadmap/": {
+      "locale": "de",
+      "page_id": "/roadmap/",
+      "source_locale": "en",
+      "source_revision": "0ce7f3f60500d9f886713e583acafc197e45bf7ae003d3f36757cae556b193b5",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/scenarios/": {
+      "locale": "de",
+      "page_id": "/scenarios/",
+      "source_locale": "en",
+      "source_revision": "1c1e8bb55a4e5302d770eaec5f112b91f6724e6f70f0ceb9743dddd048961f7d",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/search/": {
+      "locale": "de",
+      "page_id": "/search/",
+      "source_locale": "en",
+      "source_revision": "1fd599ae97802a8077550b0014400089edbd262cf10771e5dec840e0e277a724",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/universities/": {
+      "locale": "de",
+      "page_id": "/universities/",
+      "source_locale": "en",
+      "source_revision": "9158edeec13c7c4f0e361fa90ce16e26f6cb0b33e68327804bf502902f136095",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/universities/columbia/": {
+      "locale": "de",
+      "page_id": "/universities/columbia/",
+      "source_locale": "en",
+      "source_revision": "e843a7cfd1d8ba75b0cbde78387722b80d85c753ef578776e802b85be694ba29",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    }
+  },
+  "search_aliases": {
+    "/emergency/": "Notruf Polizei Feuerwehr Rettungsdienst akute Gefahr",
+    "/emergency/#gas": "Gasgeruch Gasleck",
+    "/emergency/#interpreter": "Dolmetscher Übersetzer Notruf",
+    "/guide/transportation/getting-help/": "U-Bahn Angriff Übergriff Notruf Auskunft",
+    "/guide/transportation/platform-safety/": "U-Bahn Bahnsteig Zebratafel",
+    "/scenarios/#stolen-passport": "Reisepass gestohlen Konsulat"
+  }
+}

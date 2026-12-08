@@ -1,0 +1,35 @@
+checked: 2026-12-07
+reporting:
+  - title: NYPD
+    summary: Call 911 for immediate danger or a crime in progress. For a past crime that does not require an immediate response, find the local precinct.
+    url: https://www.nyc.gov/site/nypd/bureaus/patrol/find-your-precinct.page
+    link: Find your precinct
+    guidance: https://www.nyc.gov/site/nypd/services/victim-services/how-to-report-a-crime.page
+  - title: NYC Commission on Human Rights
+    summary: Report discrimination or discriminatory harassment. You can also call 311 and ask for Human Rights. A report and a formal legal complaint are distinct steps.
+    url: https://www.nyc.gov/site/cchr/about/report-discrimination.page
+    link: Report discrimination
+    phone: "212-416-0197"
+    process: https://www.nyc.gov/site/cchr/enforcement/complaint-process.page
+  - title: NYC Office for the Prevention of Hate Crimes
+    summary: Find City reporting options and support for possible hate crimes and bias incidents.
+    url: https://www.nyc.gov/site/stophate/file-a-report/file-a-report.page
+    link: Hate crime reporting guidance
+support:
+  - title: Safe Horizon NYC Hotline
+    summary: Confidential help around the clock for survivors of domestic violence, crime, abuse, or sexual assault. Advocates can help with safety planning, crisis counseling, and referrals. The hotline offers translation services.
+    phone: "800-621-4673"
+    url: https://www.safehorizon.org/hotline
+    link: Safe Horizon hotline and chat
+  - title: NYC Family Justice Centers
+    summary: Free, confidential help for survivors of domestic or gender-based violence, regardless of immigration status. Services include safety planning, legal assistance, and referrals. People who speak any language are welcome.
+    url: https://access.nyc.gov/programs/family-justice-centers/
+    link: Find a Family Justice Center
+  - title: Crime Victim Assistance Program
+    summary: NYPD and Safe Horizon connect people with victim advocates through local precincts. You can contact an advocate without a police report. Ask the advocate how confidentiality applies to your situation.
+    url: https://www.nyc.gov/site/nypd/services/victim-services/cvap.page
+    link: Find a precinct advocate
+  - title: New York State Office of Victim Services
+    summary: Explore victim assistance programs and information on eligibility for compensation.
+    url: https://ovs.ny.gov/
+    link: NYS victim services

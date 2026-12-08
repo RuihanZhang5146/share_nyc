@@ -1,0 +1,9 @@
+statuses:
+  draft: Draft
+  needs_verification: Needs verification
+  source_checked: Source-checked
+  human_review_pending: Human review pending
+  human_reviewed: Human reviewed
+  reviewed: Reviewed
+  published: Published
+  needs_update: Needs update

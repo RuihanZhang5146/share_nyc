@@ -1,0 +1,10 @@
+<div class="topic-grid">
+  {% for topic in site.data.topics %}
+    <a class="topic-card"{% if topic.id == "personal-safety" or topic.id == "housing" or topic.id == "health" %} id="{{ topic.id }}"{% endif %} href="{{ topic.url | relative_url }}">
+      <span class="topic-top"><span class="topic-icon">{% include icon.html name=topic.icon %}</span>{% include icon.html name="arrow" class="topic-arrow" %}</span>
+      <h3>{{ topic.title }}</h3>
+      <p>{{ topic.summary }}</p>
+      {% if topic.planned %}<span class="planned-label">Full guide in development. Official resources are available now.</span>{% endif %}
+    </a>
+  {% endfor %}
+</div>

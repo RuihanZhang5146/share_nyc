@@ -1,0 +1,155 @@
+- id: threatened-on-subway
+  title: I feel threatened on the subway.
+  action: If you are in immediate danger, call 911. If you can move safely, get away from the threat. At a station, use a Help Point or alert MTA staff. Use the onboard emergency intercom if your car has one.
+  guide: /guide/transportation/getting-help/
+  link: Getting help on subway trains and in stations
+  tags: train bus unsafe emergency intercom threats subway attack assault
+- id: someone-following-me
+  title: Someone is following me.
+  action: If you feel in immediate danger, call 911 and give your location and direction of travel. If it is safe to do so, go to a staffed public place and ask for help.
+  guide: /guide/personal-safety/#someone-following-me
+  link: Street and personal safety guidance
+  tags: followed stalking street harassment
+  street_title: Following or stalking
+  next_step: If following happens repeatedly, ask a confidential advocate about a safety plan. When it is safe, save relevant messages or write down the time and place.
+  next_url: /resources/reporting/#support
+  next_link: Find confidential support
+- id: late-lab
+  title: I am leaving the laboratory late at night.
+  action: Check your route before leaving and confirm which escort or shuttle serves your campus. If you are at Lamont, check the campus shuttle timetable and ask Campus Security about local options.
+  guide: /universities/columbia/#late-night
+  link: Columbia late-night options by campus
+  tags: laboratory labs researchers escort shuttle campus
+- id: violent-incident
+  title: I witness a violent incident.
+  action: Move out of immediate danger if you can and call 911 from a safe place. Give the location, describe what is happening, and follow the dispatcher’s instructions.
+  guide: /guide/personal-safety/#violent-incident
+  link: Street and personal safety guidance
+  tags: violence witness crime injury danger
+  street_title: Seeing a violent incident
+  next_step: Stay at a safe distance and leave space for responders. For a past incident, you can contact the local NYPD precinct.
+  next_url: /emergency/#what-to-say
+  next_link: What to tell the dispatcher
+- id: harassment
+  title: I experience harassment or discrimination.
+  action: Get to a safe place if you can. Call 911 if you face immediate danger.
+  guide: /guide/personal-safety/#harassment
+  link: Street and personal safety guidance
+  tags: bias hate racism racist incident victim sexual misconduct
+  street_title: Harassment, discrimination, or bias
+  next_step: For a past suspected hate crime, contact the local NYPD precinct. You can report discriminatory harassment to the NYC Commission on Human Rights and ask an advocate about confidential support.
+  next_url: /resources/reporting/
+  next_link: Reporting and confidential support options
+- id: stolen-phone-wallet
+  title: My phone or wallet is stolen.
+  action: Get to a safe place if you can. Call 911 if there is immediate danger or the theft is in progress.
+  guide: /guide/personal-safety/#stolen-phone-wallet
+  link: Street and personal safety guidance
+  tags: theft lost device phone credit debit bank
+  street_title: Theft of a phone or wallet
+  next_step: If the theft has ended and there is no immediate danger, contact the local NYPD precinct. If bank cards are missing, use your bank’s official contact information to report the loss.
+  next_url: /resources/#digital-fraud
+  next_link: Official fraud and identity-theft resources
+- id: suspicious-call
+  title: I receive a suspicious phone call.
+  action: Hang up if the caller pressures you to pay or share personal information. Look up the organization’s number independently and call it to check the request. You can report suspected fraud to the FTC.
+  guide: /resources/#digital-fraud
+  link: Official scam and fraud resources
+  tags: scam phishing impersonation social security irs
+- id: medical-emergency
+  title: I have a medical emergency.
+  action: Call 911 for immediate medical help. Give your exact location and describe what is happening. Keep the line open until the dispatcher says to hang up.
+  guide: /emergency/#what-to-say
+  link: What to say when you call 911
+  tags: ambulance hospital injury medical care
+- id: unsafe-apartment
+  title: I feel unsafe in my apartment.
+  action: Call 911 for immediate danger or a fire. You can report non-emergency housing problems, such as a lack of heat, to NYC311. The Tenant Helpline can help you find information about your options.
+  guide: /guide/housing/
+  link: Housing and residential safety
+  tags: housing home landlord tenant repairs fire no hot water
+- id: unfamiliar-transit
+  title: I am unfamiliar with NYC public transportation.
+  action: Check the MTA route map and current service changes before you leave. Use the destination shown on station signs to confirm your direction. In a station, ask an MTA employee or use the Help Point information button.
+  guide: /guide/transportation/
+  link: Public transportation guide
+  tags: subway train bus fares directions commuting
+- id: cannot-speak
+  title: I cannot safely speak during an emergency.
+  action: If you cannot make a voice call safely, use SMS to text 911 in English or Spanish in NYC. Send your location, what is happening, and what help you need. Answer the dispatcher’s questions.
+  guide: /emergency/#text-911
+  link: NYC Text-to-911 instructions
+  tags: emergency texting silent deaf cannot speak
+- id: need-interpreter
+  title: I need help but do not speak English well.
+  action: For an emergency, call 911. Give your location if you can. Ask for an interpreter and name your language. Stay on the line.
+  guide: /emergency/#interpreter
+  link: Calling 911 and requesting an interpreter
+  tags: emergency interpreter translation language assistance english
+- id: stolen-passport
+  title: My passport is stolen.
+  action: If there is immediate danger, call 911. For a theft that already happened, contact the local NYPD precinct. A foreign passport holder should contact the embassy or consulate of the issuing country. For a U.S. passport, use the State Department’s lost or stolen passport instructions.
+  guide: /resources/#passports
+  link: Police and passport replacement resources
+  tags: theft stolen passport consulate embassy visa
+- id: smell-gas
+  title: I smell gas in my apartment.
+  action: Leave the building immediately. Avoid using switches, appliances, phones, or flames indoors. From a safe distance outside, call 911, then the building’s gas provider.
+  guide: /emergency/#gas
+  link: Suspected gas leak instructions
+  tags: gas smell odor apartment natural gas leak
+- id: co-alarm
+  title: My carbon monoxide alarm is sounding.
+  action: Get out immediately and call 911 from outside.
+  guide: /emergency/#carbon-monoxide
+  link: Carbon monoxide alarm guidance
+  tags: co detector apartment poisoning carbon monoxide
+- id: hot-station
+  title: I feel unwell in an extremely hot subway station.
+  action: Move to a cooler place if you can do so safely and tell MTA staff. Call 911 for confusion, collapse, or other signs of a serious heat emergency.
+  guide: /guide/transportation/
+  link: Transit accessibility and extreme heat
+  tags: heat illness hydration subway hot station dehydration
+
+- id: street-threat
+  title: Someone threatens me or tries to rob me on the street.
+  action: If you can safely disengage, move away and get to a safe place. Call 911 if there is immediate danger or the crime is in progress.
+  guide: /guide/personal-safety/#street-threat
+  link: Street and personal safety guidance
+  tags: street robbery threat mugging threatened intimidation
+  street_title: Threats or robbery
+  next_step: After you are safe, you can contact the local NYPD precinct to report a past incident and ask a victim advocate about support.
+  next_url: /resources/reporting/
+  next_link: Reporting and victim support
+
+- id: no-heat-hot-water
+  title: My apartment has no heat or hot water.
+  action: Notify your landlord, building manager, or superintendent. If the issue is unresolved, use NYC311 to file a housing complaint.
+  guide: /guide/housing/#heat-hot-water
+  link: Heat and hot water complaints
+  tags: no heat no hot water apartment landlord repairs 311
+- id: landlord-lockout
+  title: My landlord locked me out.
+  action: NYC311 directs tenants to call 911 to report a landlord lockout. For an eviction notice or a housing dispute, ask NYC311 for the Tenant Helpline.
+  guide: /guide/housing/#lockout
+  link: Landlord lockouts and eviction notices
+  tags: housing eviction locked out landlord changed lock tenant helpline
+- id: rental-scam
+  title: I think a rental listing is a scam.
+  action: Pause before paying. See the property and verify the owner or agent independently. If you already paid, contact your bank or payment provider promptly and report the listing to the FTC.
+  guide: /guide/housing/#rental-scams
+  link: Rental scam guidance
+  tags: apartment rental fraud fake listing deposit lease payment scam
+
+- id: urgent-care-or-er
+  title: I am unsure whether to use urgent care or an emergency department.
+  action: Call 911 for a possible life-threatening emergency. For a non-emergency concern that needs prompt care, contact your provider or an urgent care clinic.
+  guide: /guide/health/#where-to-go
+  link: Choose where to get medical care
+  tags: urgent care ER emergency department emergency room clinic doctor appointment
+- id: understand-insurance
+  title: I do not understand my health insurance.
+  action: For a non-emergency visit, check your plan documents or ask your insurer about coverage, the provider network, and what you may pay.
+  guide: /guide/health/#insurance
+  link: Health insurance terms and costs
+  tags: student health insurance network copay deductible premium coinsurance benefits costs

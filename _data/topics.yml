@@ -1,0 +1,53 @@
+- id: transportation
+  title: Public Transportation
+  icon: train
+  summary: Navigate the subway, buses, and late-night travel with confidence.
+  url: /guide/transportation/
+- id: personal-safety
+  title: Street & Personal Safety
+  icon: shield
+  summary: Find help for threats, theft, harassment, and other situations on the street.
+  url: /guide/personal-safety/
+- id: housing
+  title: Housing & Residential Safety
+  icon: home
+  summary: Find safer housing, understand tenant resources, and prepare at home.
+  url: /guide/housing/
+- id: health
+  title: Health & Medical Care
+  icon: heart
+  summary: Understand local care options, health insurance, and support.
+  url: /guide/health/
+- id: emergency
+  title: Emergency Response
+  icon: siren
+  summary: Know who to call and what to say when you need help.
+  url: /emergency/
+- id: reporting
+  title: Crime Reporting & Victim Support
+  icon: flag
+  summary: Find reporting options and support after an incident.
+  url: /guide/#reporting
+  planned: true
+- id: digital-safety
+  title: Digital & Financial Safety
+  icon: lock
+  summary: Recognize common scams and protect your accounts and devices.
+  url: /guide/#digital-safety
+  planned: true
+- id: weather
+  title: Environmental & Weather Safety
+  icon: cloud
+  summary: Prepare for extreme heat, winter weather, and flooding.
+  url: /guide/#weather
+  planned: true
+- id: universities
+  title: University Resources
+  icon: university
+  summary: Find campus-specific emergency and support services.
+  url: /universities/
+- id: new-to-nyc
+  title: New to NYC
+  icon: compass
+  summary: Start with a practical checklist for your first weeks in the city.
+  url: /new-to-nyc/

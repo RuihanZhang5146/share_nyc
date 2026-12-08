@@ -1,0 +1,7 @@
+<div class="emergency-entry">
+  <div class="wrap emergency-entry-inner">
+    <span>{% include icon.html name="siren" %} <span>In immediate danger?</span></span>
+    <a href="{{ site.data.emergency.contacts[0].href }}">Call 911</a>
+    <a class="emergency-entry-guide" href="{{ '/emergency/' | relative_url }}">Emergency guide {% include icon.html name="arrow" %}</a>
+  </div>
+</div>

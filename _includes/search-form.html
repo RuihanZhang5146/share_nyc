@@ -1,0 +1,21 @@
+<div data-search-surface data-index="{{ '/search-index.json' | relative_url }}">
+  <form role="search" class="search-form" action="{{ '/search/' | relative_url }}">
+    <label class="sr-only" for="search-{{ include.id }}">Search the guides and resources</label>
+    {% include icon.html name="search" %}
+    <input id="search-{{ include.id }}" name="q" type="search" placeholder="Search guides, scenarios, resources…" autocomplete="off" spellcheck="false">
+    <button class="button button-primary" type="submit">Search</button>
+  </form>
+  <p class="search-status" aria-live="polite" data-search-status>Search for a topic such as “subway” or “emergency.”</p>
+  <ul class="search-results" data-search-results></ul>
+  <p class="search-more"><a class="text-link" href="{{ '/search/' | relative_url }}" data-search-more hidden>View all results {% include icon.html name="arrow" %}</a></p>
+  <nav class="search-shortcuts" aria-label="Search quick links">
+    <p>Quick links</p>
+    <ul>
+      <li><a href="{{ '/emergency/' | relative_url }}">Emergency</a></li>
+      <li><a href="{{ '/guide/' | relative_url }}">Safety Guide</a></li>
+      <li><a href="{{ '/scenarios/' | relative_url }}">View all situations</a></li>
+      <li><a href="{{ '/new-to-nyc/' | relative_url }}">New to NYC</a></li>
+    </ul>
+  </nav>
+  <noscript><p>Search needs JavaScript. Browse the <a href="{{ '/guide/' | relative_url }}">Safety Guide</a> or <a href="{{ '/scenarios/' | relative_url }}">situations</a> directly.</p></noscript>
+</div>

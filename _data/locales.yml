@@ -1,0 +1,32 @@
+en:
+  name: English
+  path: ""
+  direction: ltr
+zh-CN:
+  name: 简体中文
+  path: zh-cn
+  direction: ltr
+ja:
+  name: 日本語
+  path: ja
+  direction: ltr
+ko:
+  name: 한국어
+  path: ko
+  direction: ltr
+de:
+  name: Deutsch
+  path: de
+  direction: ltr
+fr:
+  name: Français
+  path: fr
+  direction: ltr
+es:
+  name: Español
+  path: es
+  direction: ltr
+pt-BR:
+  name: Português (Brasil)
+  path: pt-br
+  direction: ltr

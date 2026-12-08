@@ -1,0 +1,74 @@
+checked: 2026-12-07
+groups:
+  - id: transit
+    title: Transit
+    links:
+      - title: MTA riding the subway
+        url: https://www.mta.info/guides/riding-the-subway
+        summary: Directions, fares, transfers, accessibility, and help.
+      - title: MTA riding the bus
+        url: https://www.mta.info/guides/riding-the-bus
+        summary: Routes, stops, paying the fare, and late-night Request-A-Stop.
+      - title: MTA service alerts
+        url: https://www.mta.info/guides/service-alerts
+        summary: Learn how to check disruptions and subscribe to updates.
+  - id: housing
+    title: Housing and fire safety
+    links:
+      - title: NYC HPD tenant rights and responsibilities
+        url: https://www.nyc.gov/site/hpd/services-and-information/tenants-rights-and-responsibilities.page
+        summary: Housing conditions, tenant protections, and the Tenant Helpline.
+      - title: NYC311 service requests
+        url: https://portal.311.nyc.gov/about-nyc-311/
+        summary: City service requests for non-emergency problems such as a lack of heat.
+      - title: FDNY fire and life safety
+        url: https://www.nyc.gov/site/fdny/education/fire-and-life-safety/fire-life-safety.page
+        summary: Official fire prevention and home safety materials.
+  - id: health
+    title: Health and medical care
+    links:
+      - title: MedlinePlus emergency and urgent care
+        url: https://medlineplus.gov/ency/patientinstructions/000593.htm
+        summary: Guidance from the National Library of Medicine on where to seek care.
+      - title: NYC Department of Health
+        url: https://www.nyc.gov/site/doh/index.page
+        summary: City health information and services.
+      - title: HealthCare.gov glossary
+        url: https://www.healthcare.gov/glossary/
+        summary: Look up terms such as deductible, copayment, and provider network. Confirm your own coverage with your insurer or university.
+  - id: digital-fraud
+    title: Scams and identity theft
+    links:
+      - title: Federal Trade Commission scam guidance
+        url: https://consumer.ftc.gov/articles/how-avoid-scam
+        summary: Recognize impersonation, verify requests, and avoid common payment scams.
+      - title: Report fraud to the FTC
+        url: https://reportfraud.ftc.gov/
+        summary: Submit a fraud or scam report to the Federal Trade Commission.
+      - title: IdentityTheft.gov
+        url: https://www.identitytheft.gov/
+        summary: Report identity theft and get a federal recovery plan.
+  - id: weather
+    title: Weather and official alerts
+    links:
+      - title: Notify NYC
+        url: https://a858-nycnotify.nyc.gov/notifynyc/
+        summary: Sign up for official City alerts about emergencies and disruptions.
+      - title: Ready New York
+        url: https://www.nyc.gov/site/em/ready/ready-new-york.page
+        summary: NYC Emergency Management’s preparation and emergency planning guides.
+      - title: National Weather Service New York
+        url: https://www.weather.gov/okx/
+        summary: Current forecasts, watches, and warnings.
+  - id: passports
+    title: Stolen passports and visas
+    links:
+      - title: NYPD guidance on reporting a past crime
+        url: https://www.nyc.gov/site/nypd/services/victim-services/how-to-report-a-crime.page
+        summary: For a theft that already happened, use the official non-emergency reporting guidance.
+      - title: U.S. Department of State guidance on lost or stolen visas
+        url: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/lost-stolen-visas.html
+        summary: If your foreign passport was stolen, contact your country’s embassy or consulate about a replacement. The State Department explains what to do if a U.S. visa was lost as well.
+      - title: U.S. Department of State lost or stolen U.S. passport
+        url: https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html
+        summary: Report a lost or stolen U.S. passport to the issuing authority and check replacement instructions.

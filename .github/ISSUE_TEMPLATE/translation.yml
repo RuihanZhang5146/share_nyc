@@ -1,0 +1,25 @@
+name: Suggest a translation or correction
+description: Request a language or improve a translation.
+body:
+  - type: markdown
+    attributes:
+      value: Keep names, incident descriptions, and personal details out of this issue. For an emergency use the relevant emergency service.
+  - type: input
+    id: language
+    attributes:
+      label: Language or locale
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page URL or article ID
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Missing text or proposed correction
+      description: Include the English wording, the suggested translation, and relevant official sources for any factual change.
+    validations:
+      required: true

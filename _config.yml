@@ -1,0 +1,46 @@
+title: Project SHARE
+description: An open community guide to safe living in New York City.
+lang: en
+url: ""
+baseurl: ""
+repository_url: "https://github.com/RuihanZhang5146/share_nyc"
+markdown: kramdown
+strict_front_matter: true
+
+collections:
+  articles:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      lang: en
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+      status: draft
+      parent_title: Safety Guide
+      parent_url: /guide/
+      nav_section: /guide/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - drafts
+  - README.md
+  - CONTRIBUTING.md
+  - CODE_OF_CONDUCT.md
+  - CONTENT_GUIDELINES.md
+  - GOVERNANCE.md
+  - ROADMAP.md
+  - SECURITY.md
+  - VERIFICATION.md
+  - TRANSLATION_GUIDELINES.md
+  - CHANGELOG.md
+  - docs
+  - vendor
+  - script

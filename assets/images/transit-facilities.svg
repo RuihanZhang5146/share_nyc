@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-labelledby="title description">
+  <title id="title">Two subway platform signs</title>
+  <desc id="description">A blue Help Point with a red emergency button above a green information button, and a black and white striped conductor board.</desc>
+  <rect width="760" height="322" fill="#edf4fc"/>
+  <rect x="18" y="18" width="353" height="286" rx="16" fill="#f9fbff" stroke="#ccd9e9"/>
+  <rect x="389" y="18" width="353" height="286" rx="16" fill="#f9fbff" stroke="#ccd9e9"/>
+  <g font-family="system-ui, sans-serif" fill="#152b46">
+    <text x="39" y="52" font-size="18" font-weight="700">Help Point</text>
+    <text x="410" y="52" font-size="18" font-weight="700">Conductor board</text>
+    <text x="410" y="259" font-size="14">Look above the platform.</text>
+    <text x="410" y="279" font-size="14">Stay back from the edge.</text>
+  </g>
+  <path d="M75 276h78M424 226h291" stroke="#b7c9df" stroke-width="2"/>
+  <path d="M114 276V143" stroke="#7092b5" stroke-width="8"/>
+  <rect x="88" y="77" width="52" height="149" rx="12" fill="#1f5596" stroke="#133961" stroke-width="2"/>
+  <rect x="100" y="84" width="28" height="10" rx="5" fill="#a9dcff"/>
+  <path d="M105 112h18m-18 7h18m-18 7h18" stroke="#bbd8f5" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="114" cy="156" r="9" fill="#c9444d" stroke="#fff" stroke-width="2"/>
+  <circle cx="114" cy="192" r="9" fill="#28875f" stroke="#fff" stroke-width="2"/>
+  <path d="M140 156h39m-39 36h39" stroke="#8ba1b9" stroke-width="1.5"/>
+  <g font-family="system-ui, sans-serif" font-size="13.5" font-weight="650" fill="#233e59">
+    <text x="187" y="161">Emergency</text>
+    <text x="187" y="197">Information</text>
+  </g>
+  <path d="M460 81h218m-181 0v34m145-34v34" stroke="#809ab7" stroke-width="2"/>
+  <rect x="429" y="111" width="272" height="28" rx="4" fill="#151c29"/>
+  <path d="M441 115h19v20h-19zm40 0h19v20h-19zm40 0h19v20h-19zm40 0h19v20h-19zm40 0h19v20h-19zm40 0h19v20h-19zm40 0h15v20h-15z" fill="#fff"/>
+  <path d="M523 226v-52q0-12 12-12h68q12 0 12 12v52m-92-13h92m-73-34h54v18h-54z" fill="#dae7f7" stroke="#507aa4" stroke-width="2"/>
+  <path d="M546 207h5m35 0h5" stroke="#507aa4" stroke-width="3" stroke-linecap="round"/>
+</svg>

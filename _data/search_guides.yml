@@ -1,0 +1,40 @@
+- title: NYC emergency services and 911
+  summary: Get immediate police, fire, or medical help in New York City.
+  url: /emergency/
+  tags: 911 emergency ambulance police danger call urgencias Notruf Urgence Emergencia Emergência 报警 紧急 緊急 긴급
+  priority: 2
+- title: Calling 911 and requesting an interpreter
+  summary: Ask for language assistance on a NYC 911 voice call.
+  url: /emergency/#interpreter
+  tags: emergency interpreter translator language assistance 911 interpretación intérprete interprète Dolmetscher 口译 翻译 通訳 통역
+  priority: 2
+- title: NYC Text-to-911
+  summary: Use SMS if you cannot safely make a voice call. English and Spanish are supported in NYC.
+  url: /emergency/#text-911
+  tags: unable speak deaf silent emergency sms text to 911 短信 文字 문자 SMS
+  priority: 2
+- title: 988 mental health and crisis support
+  summary: Call or text for emotional distress, suicidal thoughts, or a substance use crisis.
+  url: /emergency/#which-number
+  tags: suicide suicidal crisis suicide suicidio Suizid suicídio 自杀 自殺 자살 988
+  priority: 2
+- title: Suspected gas leak
+  summary: Find the emergency steps for a natural gas smell in a building.
+  url: /emergency/#gas
+  tags: smell gas leak gas smell apartment odeur gaz fuga Gasgeruch vazamento 漏气 煤气 ガス 가스
+  priority: 4
+- title: NYC311 housing services
+  summary: Report non-emergency housing issues such as no hot water through NYC311.
+  url: /guide/housing/#heat-hot-water
+  tags: no hot water no heat landlord apartment housing 311 lack heating eau chaude agua caliente água quente Warmwasser 热水 お湯 온수
+  priority: 1
+- title: Report discrimination or racism
+  summary: Find discrimination complaints, hate crime reporting, and confidential support.
+  url: /resources/reporting/#reporting
+  tags: discrimination racism racist hate bias Rassismus racismo racisme discriminação 种族歧视 人種差別 인종차별
+  priority: 1
+- title: Campus escort and late-night shuttle
+  summary: Check Columbia escort boundaries, eligibility, and service hours before leaving the lab.
+  url: /universities/columbia/#late-night
+  tags: late night lab laboratory shuttle escort Columbia campus 夜间 实验室 夜間 연구실 Labor laboratoire laboratório
+  priority: 4

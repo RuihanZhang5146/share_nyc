@@ -1,0 +1,19 @@
+name: Suggest a website feature
+description: Propose an improvement to the site.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for website feedback. Keep names, addresses, private details, and incident reports out of the issue.
+  - type: textarea
+    id: request
+    attributes:
+      label: Details
+      description: Describe what you want to be able to do and how it would help.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or context
+      description: Add official links or relevant nonsensitive browser and device information.

@@ -1,0 +1,19 @@
+name: Report an accessibility issue
+description: Report a barrier to using the site.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for website feedback. Keep names, addresses, private details, and incident reports out of the issue.
+  - type: textarea
+    id: request
+    attributes:
+      label: Details
+      description: Provide the page address, what you tried, and how to reproduce the barrier.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or context
+      description: Add official links or relevant nonsensitive browser and device information.
