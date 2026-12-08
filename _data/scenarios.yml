@@ -53,8 +53,8 @@
 - id: suspicious-call
   title: I receive a suspicious phone call.
   action: Hang up if the caller pressures you to pay or share personal information. Look up the organization’s number independently and call it to check the request. You can report suspected fraud to the FTC.
-  guide: /resources/#digital-fraud
-  link: Official scam and fraud resources
+  guide: /guide/digital-safety/#verify
+  link: Suspicious calls, texts, and emails
   tags: scam phishing impersonation social security irs
 - id: medical-emergency
   title: I have a medical emergency.

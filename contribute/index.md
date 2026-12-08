@@ -11,7 +11,7 @@ tags: [GitHub, suggest, edit, contribution, governance, corrections, maintenance
 <h2 id="github">GitHub project</h2>
 {% if repo != blank %}
 <p><a class="text-link" href="{{ repo }}">{% include icon.html name="github" %} SHARE GitHub repository {% include icon.html name="external" %}</a></p>
-<p>The repository is currently private. GitHub links require access from the project maintainer.</p>
+<p>The repository is public. You can browse the code and use a GitHub account to submit feedback or proposed changes.</p>
 {% else %}
 <p>The repository link will appear here once the maintainer configures access.</p>
 {% endif %}

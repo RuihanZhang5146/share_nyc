@@ -27,20 +27,17 @@
   title: Crime Reporting & Victim Support
   icon: flag
   summary: Find reporting options and support after an incident.
-  url: /guide/#reporting
-  planned: true
+  url: /resources/reporting/
 - id: digital-safety
   title: Digital & Financial Safety
   icon: lock
   summary: Recognize common scams and protect your accounts and devices.
-  url: /guide/#digital-safety
-  planned: true
+  url: /guide/digital-safety/
 - id: weather
   title: Environmental & Weather Safety
   icon: cloud
   summary: Prepare for extreme heat, winter weather, and flooding.
-  url: /guide/#weather
-  planned: true
+  url: /guide/weather/
 - id: universities
   title: University Resources
   icon: university

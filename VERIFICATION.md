@@ -38,3 +38,10 @@ This project does not call helpline numbers during tests. The browser check conf
 ## v0.2
 
 See the [maintained verification checklist](docs/VERIFICATION_CHECKLIST.md) for current source checks, changes to the evening shuttle treatment, and remaining review tasks.
+
+## December 8, 2026 guide additions
+
+- [Digital and financial safety](guide/digital-safety/index.md) uses FTC guidance on phishing, impersonation, job scams, payments, and account recovery, plus IdentityTheft.gov and official Apple and Google device guidance. Rental questions link to the existing housing guide.
+- [Environmental and weather safety](guide/weather/index.md) uses NYC Emergency Management, NYC Health, AirNow, the National Weather Service, and official City and MTA alerts. Current alerts, air quality, and cooling center hours come from the linked services.
+- [Reporting and victim support](resources/reporting/index.md) adds a starting-point list, checks the scope of online police reporting against NYPD, and links to the New York State Office of Victim Services for compensation eligibility and documents.
+- Human editorial and translation review remain pending for these additions.

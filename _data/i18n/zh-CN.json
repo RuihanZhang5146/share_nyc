@@ -29,7 +29,7 @@
       "locale": "zh-CN",
       "page_id": "/",
       "source_locale": "en",
-      "source_revision": "26521d5e995d693b1c281f2f0d7d8c93e2bf4418d94f3e4b50bc4f25ef00d568",
+      "source_revision": "199abe8771e63942173046639d25ae2cffdcb0d17786eae79d05823d898f6dfe",
       "translation_reviewed_by": null,
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
@@ -65,7 +65,7 @@
       "locale": "zh-CN",
       "page_id": "/contribute/",
       "source_locale": "en",
-      "source_revision": "ce5baa39c78510ade3154cda0d27089e4713363ee58e4cd2a6e29a4ed0b3c93a",
+      "source_revision": "cdc96b1a5a907b10a03d9a8169daa416444fb1efff39dfbceda8804f736b0450",
       "translation_reviewed_by": null,
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
@@ -92,7 +92,16 @@
       "locale": "zh-CN",
       "page_id": "/guide/",
       "source_locale": "en",
-      "source_revision": "7bee571cb334213ca052bf8196f3590f008e4cabbf592060f927e03d83b246fd",
+      "source_revision": "fa5ce7e9d3e2ab2a958f7c7e9f69ce823d8f837c498f7f3da1da8352ac10403d",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
+    "/guide/digital-safety/": {
+      "locale": "zh-CN",
+      "page_id": "/guide/digital-safety/",
+      "source_locale": "en",
+      "source_revision": "ed48399d3fd9c909e48f2d66f6f77339c04ba934ba9001c2be0f466b1e5d6cbf",
       "translation_reviewed_by": null,
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
@@ -133,6 +142,15 @@
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
     },
+    "/guide/weather/": {
+      "locale": "zh-CN",
+      "page_id": "/guide/weather/",
+      "source_locale": "en",
+      "source_revision": "84533a5dbd929e6fd270d14eab4deafc08563d5a9a68f569419dfcb6be0e0fb6",
+      "translation_reviewed_by": null,
+      "translation_reviewed_date": null,
+      "translation_status": "machine_translated"
+    },
     "/new-to-nyc/": {
       "locale": "zh-CN",
       "page_id": "/new-to-nyc/",
@@ -146,7 +164,7 @@
       "locale": "zh-CN",
       "page_id": "/resources/",
       "source_locale": "en",
-      "source_revision": "42c54bbb37394234b36ff942534af33c31f65a2c18b875449f6a141e12633e42",
+      "source_revision": "90daf261f674d5d95e0808992d09e0a2841e9c7eb5943728f02c2e0826371e6d",
       "translation_reviewed_by": null,
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
@@ -155,7 +173,7 @@
       "locale": "zh-CN",
       "page_id": "/resources/reporting/",
       "source_locale": "en",
-      "source_revision": "26bb512f22e1c5ce31b7cb7902f4a6f6bb5d92479de57eefb841a575495d8162",
+      "source_revision": "3594d9fdba0b17d83a4d93d0b92ff942015bb2ae702fd6708e8a6865a16aecc9",
       "translation_reviewed_by": null,
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
@@ -173,7 +191,7 @@
       "locale": "zh-CN",
       "page_id": "/scenarios/",
       "source_locale": "en",
-      "source_revision": "1c1e8bb55a4e5302d770eaec5f112b91f6724e6f70f0ceb9743dddd048961f7d",
+      "source_revision": "8545ae0b8a5143f3352b8d0411b6c314078a3f382fc4d2c402539861c54b8253",
       "translation_reviewed_by": null,
       "translation_reviewed_date": null,
       "translation_status": "machine_translated"
@@ -210,11 +228,14 @@
     "/emergency/": "紧急 求助 报警 急救 警察 救护车 911",
     "/emergency/#gas": "燃气 气味 煤气泄漏",
     "/emergency/#interpreter": "口译 翻译 不会说英文",
+    "/guide/digital-safety/": "钓鱼短信 诈骗 求职诈骗 冒充 盗用身份 盗刷 验证码 找回账号 手机丢失 社会安全号码",
     "/guide/health/": "医疗 医保 急诊 非危及生命 急症门诊 校园医疗 就医",
     "/guide/housing/": "住房 租房 安全 暖气 热水 租客 法律援助 押金 房东",
     "/guide/personal-safety/": "街头安全 被跟踪 尾随 威胁 抢劫 手机失窃 骚扰 歧视 旁观者 骑行 步行",
     "/guide/transportation/getting-help/": "地铁 袭击 求助 通话 对讲机",
     "/guide/transportation/platform-safety/": "斑马牌 斑马板 地铁 轨道 站台 司乘",
+    "/guide/weather/": "天气预警 高温 避暑点 中暑 暴雨 积水 地下室 洪水 严寒 雪 烟霾 空气质量 停电",
+    "/resources/reporting/": "报案 报警 受害者援助 保密求助 犯罪补偿 费用报销 警察分局",
     "/scenarios/#landlord-lockout": "房东换锁 被锁门外 驱逐 租客求助",
     "/scenarios/#rental-scam": "租房骗局 租房诈骗 假房源 押金",
     "/scenarios/#someone-following-me": "被跟踪 有人跟着我",

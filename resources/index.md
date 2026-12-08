@@ -13,6 +13,8 @@ tags: [sources, tenant, healthcare, financial scam, transit, alerts, FDNY, repor
 {% for group in site.data.resources.groups %}
   <section id="{{ group.id }}">
     <h2>{{ group.title }}</h2>
+    {% if group.id == 'digital-fraud' %}<p><a class="text-link" href="{{ '/guide/digital-safety/' | relative_url }}">Digital &amp; Financial Safety</a></p>{% endif %}
+    {% if group.id == 'weather' %}<p><a class="text-link" href="{{ '/guide/weather/' | relative_url }}">Environmental &amp; Weather Safety</a></p>{% endif %}
     <ul class="article-list">
       {% for resource in group.links %}
         <li><h3><a href="{{ resource.url }}">{{ resource.title }}</a></h3><p>{{ resource.summary }}</p></li>
